@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Poultry reproduction facilities",
+  "hosts": [
+    "dados.agricultura.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_poultry_reproduction_facilities",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_POULTRY_REPRODUCTION_FACILITIES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
